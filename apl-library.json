@@ -1,0 +1,20 @@
+{
+  "name": "parse",
+  "package": "parse",
+  "version": "1.0.0",
+  "title": "مكتبة parse — التحليل بقوالب النصوص للغة APL",
+  "description": "التحليل بقوالب النصوص. كلمات عربية للغة APL تلف حزمة parse.",
+  "entry": "parse_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "parse"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "parse"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-parse"
+}
